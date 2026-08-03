@@ -1,0 +1,15 @@
+{
+  "name": "diadiadoecommerce",
+  "description": "Métodos de Mercado Livre com IA — Dia a Dia do Ecommerce.",
+  "owner": {
+    "name": "Dia a Dia do Ecommerce",
+    "url": "https://github.com/diadiadoecommerceia"
+  },
+  "plugins": [
+    {
+      "name": "metodos-ml",
+      "source": "./plugin",
+      "description": "5 métodos de Mercado Livre com IA: Segurança, Perguntas, Defesa, Neuropersuasão e Auditoria de Segurança."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "metodos-ml",
+  "displayName": "Métodos Mercado Livre — Dia a Dia do Ecommerce",
+  "version": "1.0.0",
+  "description": "5 métodos de Mercado Livre com IA: Segurança da plataforma, Agente de Perguntas, Defesa/Reclamações, Neuropersuasão de anúncios e Auditoria de Segurança.",
+  "author": {
+    "name": "Dia a Dia do Ecommerce",
+    "url": "https://github.com/diadiadoecommerceia"
+  },
+  "keywords": ["mercado-livre", "ecommerce", "vendas", "seguranca", "atendimento"],
+  "license": "MIT"
+}
